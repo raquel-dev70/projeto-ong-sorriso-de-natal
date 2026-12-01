@@ -15,6 +15,6 @@ Já montei toda a estrutura do site e estou na etapa de verificação e reajuste
   </a>
 </p>
 
-### 📌 Status do Projeto
+### Status do Projeto
 Em fase final de revisão e ajustes de código.
 [Acesse o site do projeto aqui](https://sorrisodenatal.netlify.app)
