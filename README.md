@@ -4,6 +4,7 @@
 Já montei toda a estrutura do site e estou na etapa de verificação e reajuste dos códigos do projeto. As funcionalidades e telas já foram implementadas, com elas utilizando HTML, CSS e JavaScript.
 
 <h3 translate="no">Tecnologias Utilizadas</h3>
+
 * **HTML5** (Estruturação das páginas)
 * **CSS3** (Estilização e layout)
 * **JavaScript** (Interatividade e lógica)
